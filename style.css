@@ -1,0 +1,207 @@
+  body{
+    background: #FF03F747  ;
+    transition: background-color 0.1s, color 0.4s; 
+  }
+    
+.opop{
+    
+      
+    margin-bottom: 1%;
+    font-style:italic;
+
+   font-size: large;
+     font-weight: bold;
+  margin-top: 40px;
+ 
+  }
+  .night .opop{
+    margin-bottom: 1%;
+    font-style: normal;
+
+   font-size: large;
+     font-weight: bold;
+ 
+  }
+  #output{
+    font-family: serif;
+    font-size: xx-large;
+        font-style: italic;
+  color: #aa45c9;
+           font-weight: bold;
+   text-shadow: 1px 1px 1px #ffffff;
+   text-align: center;
+ letter-spacing: 3px;
+ word-spacing: 5px;
+  }
+  .night #output{
+    font-family: serif;
+    font-size: xx-large;
+        font-style: italic;
+      color: #000000;
+           font-weight: bold;
+   text-shadow: 1px 1px 2px #ffffff ;
+   text-align: center;
+  }
+  .calculator{
+   width: 100%;
+      border-radius: 30px;
+      justify-content: center;
+      margin-top:  15%;
+   
+   margin-left: -10px;
+    }
+    .night   .calculator{
+      
+      border-radius: 30px;
+      justify-content: center;
+   
+      
+    }
+input{
+      width: 70%;
+      height:35px;
+          margin-left: 20px;
+          margin-top: 30px;
+          border-radius: 20px;
+          border: 3px dotted #FF26E773;
+          text-align: right;
+          font-size: xx-large;
+          color:#FF14F8AD;
+          background: #93939338;
+          background: linear-gradient(to left,#F8C1FA,#F4AEFF,#F871FD)
+    }
+    .night input{
+      width: 70%;
+      height:35px;
+          margin-left: 20px;
+          margin-top: 30px;
+          border-radius: 20px;
+          border: 2px solid #000000;
+          text-align: right;
+          font-size: xx-large;
+          color:  #FFFFFF;
+        
+          background: #6D6D6D;
+          background: linear-gradient(to left,#000000,#5F5F5F,#959393)
+    }
+ .buttons{
+ margin-top: 16px;
+    margin-left: 14px;
+    width: 100%;
+    height: 100%;
+
+
+    }
+    
+    button{
+      width:20%;
+      height: 6%;
+     margin: 2% 1%;
+    border-radius:29px;
+    font-size :large;
+   background: #85858530;
+    border: 3px solid #FF26CD66;
+    text-align: center;
+    font-size: x-large;
+  background: linear-gradient(to left ,#F682FF,#FFC2F8,#FF9AEA)
+ 
+
+    }
+    .night button{
+      border:2px solid #000000;
+      background:#898888;
+      background: linear-gradient(to left,#484848,#A0A0A0,#959393)
+    }
+    button:active{
+      color: #070009;
+      text-shadow: 2px 2px 2px #1A191A;
+      background:#FF0AC3A1;
+     
+      
+    }
+    .night  button:active{
+      color: #FDF8FF;
+      text-shadow: 1px 1px 3px #FDF8FF ;
+      background:  #000000;
+     
+    }
+    
+      .sum{
+      background:#18B33E;
+         border: 3px solid #04A109A3;
+    }
+    .night .sum{
+      background:  #0BA12F;
+      border: 3px solid #0D5830A3
+    }
+    .night .delet{
+      background:#B80000;
+      border: 3px solid #470303C4
+    }
+    .delet{
+      background:#C20303  ;
+      border: 3px solid #A10404A3
+    }
+    .delet:active {
+      background: #FF0000;
+    }
+    .night  .delet:active {
+      background: #970404;
+      
+    }
+    .sum:active {
+      background: #7BFB67 ;
+    }
+     .night .sum:active {
+      background: #078D28 }
+  .night #toggleButton{
+    
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    text-align: center;
+    background: #8F8F8F;
+    position: fixed;
+    bottom:83%;
+    right: 5%;
+    border: none;
+    font-size: 30px;
+   }
+   
+    #toggleButton{
+    /* margin-left: 115px;*/
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+  text-align: center;
+    background: #6c0e6133;
+    position: fixed;
+    bottom:83%;
+    right: 5%;
+    font-size: 30px;
+    
+   }
+   .night {
+     background:  #B6B6B699;
+     color: #8B8B8E;
+    
+   }
+  .night #p{
+     color:
+     #000000;
+   }
+   #p{
+     color: #C603FF73;
+     
+   }
+  .pp{
+    font-size: xx-large;
+    font-style: italic;
+    font-weight: bold;
+    
+  }
+  .p{
+    font-size: xx-large;
+        font-style: italic;
+       
+  }
